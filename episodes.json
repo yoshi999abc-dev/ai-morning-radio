@@ -1,5 +1,10 @@
 [
  {
+  "date": "2026-11-29",
+  "title": "Claudeが自社APIをRustに移行、Claude Codeの頼んでいない変更、compact後にルールを入れ直す",
+  "seconds": 104.17
+ },
+ {
   "date": "2026-11-28",
   "title": "Grok Botに上位プラン構想、Gmail MCPが送信に対応、Claude Codeの承認待ちを減らす",
   "seconds": 103.66
