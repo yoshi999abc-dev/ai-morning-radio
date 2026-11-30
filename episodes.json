@@ -1,5 +1,10 @@
 [
  {
+  "date": "2026-12-01",
+  "title": "CursorがGrok Buildに改名、Claude CodeのレビューがREVIEW.mdに対応",
+  "seconds": 120.51
+ },
+ {
   "date": "2026-11-30",
   "title": "偽のClaude Codeスキルがパスワードを盗む、AIで図面の一次照査",
   "seconds": 91.69
